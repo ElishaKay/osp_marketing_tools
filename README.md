@@ -13,6 +13,10 @@ As of early February 2025, the LLM clients that support MCP include:
 
 Read our vision paper on how [Agentic AI will benefit marketing](https://openstrategypartners.com/blog/mastering-llm-interaction-preparing-marketing-teams-for-agentic-ai-success-with-mcp/).
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/open-strategy-partners-osp-marketing-tools).
+
 ## Features
 
 ### 1. OSP Product Value Map Generator
